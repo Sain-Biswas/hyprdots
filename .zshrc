@@ -109,18 +109,4 @@ alias gtrash="git stash --include-untracked"
 
 
 
-# pnpm
-export PNPM_HOME="/home/sainbiswas/.local/share/pnpm"
-case ":$PATH:" in
-  *":$PNPM_HOME/bin:"*) ;;
-  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
-esac
-# pnpm end
-
-# bun completions
-[ -s "/home/sainbiswas/.bun/_bun" ] && source "/home/sainbiswas/.bun/_bun"
-
-# bun
-export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
-# bun end
+source "${HOME}/hyprdots/zsh/extra.zsh"
