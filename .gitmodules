@@ -5,5 +5,5 @@
 	path = .config/nvim
 	url = https://github.com/Sain-Biswas/nvim.git
 [submodule ".fonts"]
-	path = .fonts
+	path = .local/share/fonts
 	url = https://github.com/Sain-Biswas/hyprdots-fonts.git
